@@ -1,0 +1,8 @@
+# Esto es un comentario: Ignorar archivos de terceros
+normalize.css
+vendor/normalize.css
+styles/normalize.css
+
+# También es buena idea ignorar estos siempre:
+.gitignore
+.prettierignore
